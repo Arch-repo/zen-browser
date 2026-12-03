@@ -55,6 +55,15 @@
   --zen-colors-hover-bg: var(--anto-ui-surface-hover) !important;
   --zen-colors-border: var(--anto-ui-border) !important;
   --zen-colors-border-contrast: var(--anto-ui-border-glass) !important;
+  --zen-input-border-color: var(--anto-ui-border-glass) !important;
+  --zen-accent-button-background: var(--anto-accent) !important;
+  --zen-accent-button-color: var(--anto-selected-foreground) !important;
+  --zen-active-split-outline-color: var(--anto-accent) !important;
+  --zen-split-view-active-tab-bg: var(--anto-ui-surface-selected) !important;
+  --zen-essential-tab-selected-bg: var(--anto-ui-surface-selected) !important;
+  --zen-essential-tab-selected-bg-hover: var(--anto-ui-surface-hover) !important;
+  --zen-pinned-separator-color: var(--anto-ui-border) !important;
+  --zen-loading-progress-bar-color: var(--anto-accent) !important;
   --zen-branding-bg: #24212d !important;
   --zen-branding-bg-reverse: var(--anto-foreground) !important;
   --zen-main-browser-background: var(--anto-ui-panel) !important;

@@ -69,7 +69,7 @@ def render(palette, material, output):
     (managed / 'content.css').write_text(content)
     for kind, name in (('Chrome', 'chrome'), ('Content', 'content')):
         (output / ('user' + kind + '.css')).write_text(f'/* Anto426 Monet: managed import */\n@import url("anto426/{name}.css");\n')
-    (output / 'theme.json').write_text(json.dumps({'name': 'Anto426 Monet', 'version': '1.0.0', 'zen': '1.23b', 'gecko': '157.0', 'opacity': opacity}, indent=2) + '\n')
+    (output / 'theme.json').write_text(json.dumps({'name': 'Anto426 Monet', 'version': '1.1.0', 'zen': '1.24.3b', 'gecko': '160.0.1', 'opacity': opacity}, indent=2) + '\n')
 
 
 def main():

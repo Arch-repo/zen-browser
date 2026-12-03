@@ -1,4 +1,4 @@
-# Compatibility audit, 5 October 2026
+# Compatibility audit, 3 December 2026
 
 The existing fork retained Catppuccin's MIT license. The latest Catppuccin
 source, `c855685442c6040c4dda9c8d3ddc7b708de1cbaa` (28 September 2025), was
@@ -9,8 +9,8 @@ Additional current references reviewed for changed selectors and behavior:
 
 | Reference | Revision/date | Findings used |
 | --- | --- | --- |
-| [Zen 1.23b](https://github.com/zen-browser/desktop/releases/tag/1.23b) | `c6acdfeef8e60fe8856f2cb2007299c7241aab98`, 3 October 2026 | Actual shipped Gecko 157 CSS, toolbar pseudo-elements, fields, popup parts, workspace/folder/media classes |
-| [Natsumi Browser](https://github.com/greeeen-dev/natsumi-browser) | `6002858f7766389a0b6a3bf0834e68ba56d603b3`, 2 October 2026 | Modular theme boundaries, current sidebar and URL bar hooks; no Sine/JS loader imported |
+| [Zen 1.24.3b](https://github.com/zen-browser/desktop/releases/tag/1.24.3b) | `a127b1d27e5bb1f32f4b0f2368e7b1a81eb23e6f`, 18 November 2026 | Actual shipped Gecko 160.0.1 CSS, `--zen-input-border-color`, `--zen-accent-button-*`, split-view/essential/pinned/loading tokens, toolbar pseudo-elements, fields, popup parts, workspace/folder/media classes |
+| [Natsumi Browser](https://github.com/greeeen-dev/natsumi-browser) | `c78d2c0c57986464ed9258c7a0eb82d8e7da69fb` (`v6.12.5`), November 2026 | Modular theme boundaries, current sidebar and URL bar hooks; no Sine/JS loader imported |
 | [Transparent Zen](https://github.com/sameerasw/zen-themes/tree/main/TransparentZen) | `b8e80bfbe3ed1bc4b7fd4859d3c12ffbf0682226`, 13 September 2026 | Linux/browser transparency preferences, preserving native content behavior |
 | [Nebula](https://github.com/JustAdumbPrsn/Zen-Nebula) | `31ba4a3bde77391e173a6a3460d9fb0ab9bca8a0`, 7 May 2026 | Native split/compact boundaries, current selectors for the URL bar, essentials and media |
 
@@ -38,5 +38,5 @@ browser's alpha background. CSS does not capture or imitate the desktop itself.
 
 Zen's backdrop owns the single panel tint. Internal pages have transparent
 canvases so they do not multiply that alpha; cards still receive the shared
-surface role. The integration test on Zen 1.23b exercises the real native popup,
+surface role. The integration test on Zen 1.24.3b exercises the real native popup,
 preferences, text/geometry roles and live changes below the GPU-composited window.
